@@ -18,9 +18,9 @@
 ## 📸 Screenshots
 
 ### 🔔 Notification Panel
-| Before (Stock) | After (Liquid Glass) |
+| Beautiful | Liquid Glass|
 |---|---|
-| ![Notif before](images/[NOTIF-BEFORE.png]) | ![Notif after](images/[NOTIF-AFTER.png]) |
+| ![Notif Beautiful](images/[NOTIF-LiquidGlass.png]) | ![Notif after](images/[Screenshot_20261205_035322-Screenshot_20261205_035319.jpg]) |
 
 ### 🎛️ Control Center Boxes
 | Box style 1 | Box style 2 |
