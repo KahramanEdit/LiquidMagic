@@ -13,6 +13,9 @@
 
 > **⚠️ Notice:** Unofficial / community project. Not endorsed by Nubia / RedMagic.
 
+> [!NOTE]
+> It has been confirmed by photos that it works on other Redmagic 11Pro devices.
+> 
 ---
 
 ## 📸 Screenshots
