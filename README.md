@@ -18,22 +18,20 @@
 ## 📸 Screenshots
 
 ### 🔔 Notification Panel
-| Beautiful | Liquid Glass|
-|---|---|
-| ![Notif Beautiful](images/[NOTIF-LiquidGlass.png]) | ![Notif after](images/[Screenshot_20261205_035322-Screenshot_20261205_035319.jpg]) |
+![Notification Panel](Screenshot_20261205_035315.jpg)
 
 ### 🎛️ Control Center Boxes
-| Box style 1 | Box style 2 |
+| Tiles (page 1) | Tiles (page 2) |
 |---|---|
-| ![CC boxes 1](images/[CC-BOXES-1.png]) | ![CC boxes 2](images/[CC-BOXES-2.png]) |
+| ![CC boxes 1](Screenshot_20261205_035319.jpg) | ![CC boxes 2](Screenshot_20261205_035322.jpg) |
 
 ### 🎵 Media Card
-![Media card](images/[MEDIA-CARD.png])
+![Media Card](Screenshot_20261205_035328.jpg)
 
 ### 📊 Volume & Other Panels
 | Panel 1 | Panel 2 | Panel 3 |
 |---|---|---|
-| ![Panel 1](images/[PANEL-1.png]) | ![Panel 2](images/[PANEL-2.png]) | ![Panel 3](images/[PANEL-3.png]) |
+| ![Panel 1](Screenshot_20261205_042226.jpg) | ![Panel 2](Screenshot_20261205_042230.jpg) | ![Panel 3](Screenshot_20261205_042250.jpg) |
 
 ## 📌 Overview
 RedMagic Liquid Glass hooks `com.android.systemui` on REDMAGICOS 11.x (Android 16) and applies an iOS 26 Liquid Glass aesthetic to the Control Center (CC), detail panels (brightness / volume / media device), notification panel cards and QS sliders. Every feature is an independent toggle, and 24 optical / surface / spring parameters are adjustable via sliders in real time.
