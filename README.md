@@ -21,24 +21,24 @@
 ## 📸 Screenshots
 
 ### 🔔 Bildirim Paneli
-![Bildirim Paneli](LiquidMagic/BildirimPaneli.jpg)
+![Bildirim Paneli](ScreenShots/BildirimPaneli.jpg)
 
 ### 🎵 Media Card
-![Media Card 1](LiquidMagic/MediaKart1.jpg)
-![Media Card 2](LiquidMagic/MediaKart2.jpg)
+![Media Card 1](ScreenShots/MediaKart1.jpg)
+![Media Card 2](ScreenShots/MediaKart2.jpg)
 
 ### ⚡ Quick Panel
-![Quick Panel 1](LiquidMagic/QuickPanel1.jpg)
-![Quick Panel 2](LiquidMagic/QuickPanel2.jpg)
+![Quick Panel 1](ScreenShots/QuickPanel1.jpg)
+![Quick Panel 2](ScreenShots/QuickPanel2.jpg)
 
 ### 🔊 Volume & Other Panels
-![Volume Panel 1](LiquidMagic/VolumePanel1.jpg)
-![Volume Panel 2](LiquidMagic/VolumePanel2.jpg)
-![Other Panels 1](LiquidMagic/SesVeDiğerPaneller1.jpg)
-![Other Panels 2](LiquidMagic/SesVeDiğerPaneller2.jpg)
+![Volume Panel 1](ScreenShots/VolumePanel1.jpg)
+![Volume Panel 2](ScreenShots/VolumePanel2.jpg)
+![Other Panels 1](ScreenShots/SesVeDiğerPaneller1.jpg)
+![Other Panels 2](ScreenShots/SesVeDiğerPaneller2.jpg)
 
 ### ⚙️ Settings Panel
-![Settings Panel](LiquidMagic/ÖnAyarPaneli.jpg)
+![Settings Panel](ScreenShots/ÖnAyarPaneli.jpg)
 
 ## 📌 Overview
 RedMagic Liquid Glass hooks `com.android.systemui` on REDMAGICOS 11.x (Android 16) and applies an iOS 26 Liquid Glass aesthetic to the Control Center (CC), detail panels (brightness / volume / media device), notification panel cards and QS sliders. Every feature is an independent toggle, and 24 optical / surface / spring parameters are adjustable via sliders in real time.
