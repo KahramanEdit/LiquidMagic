@@ -39,6 +39,7 @@
 
 ### ⚙️ Settings Panel
 ![Settings Panel](LiquidMagic/ScreenShots/ÖnAyarPaneli.jpg)
+
 ## 📌 Overview
 RedMagic Liquid Glass hooks `com.android.systemui` on REDMAGICOS 11.x (Android 16) and applies an iOS 26 Liquid Glass aesthetic to the Control Center (CC), detail panels (brightness / volume / media device), notification panel cards and QS sliders. Every feature is an independent toggle, and 24 optical / surface / spring parameters are adjustable via sliders in real time.
 
